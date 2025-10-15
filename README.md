@@ -1,0 +1,1 @@
+# FastAPI_Auth_With_Default_User_Settings_Using_Email_Auth_jwt_local_storage
